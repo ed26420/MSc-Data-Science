@@ -1,0 +1,14 @@
+{
+    "search_keyword": "Data Scientist",
+    "source_url": "https://realpython.github.io/fake-jobs/",
+    "total_results": 1,
+    "results": [
+        {
+            "title": "Data scientist",
+            "company": "Thomas Group",
+            "location": "Port Robertfurt, AA",
+            "date_posted": "2021-04-08",
+            "apply_url": "https://realpython.github.io/fake-jobs/jobs/data-scientist-26.html"
+        }
+    ]
+}
